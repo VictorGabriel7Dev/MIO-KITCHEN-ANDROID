@@ -20,7 +20,7 @@
     <string name="pop_before_start">O app vai iniciar em breve…</string>
     <string name="pop_started">Concluído!</string>
     <string name="pio_permission_checking">Verificando e obtendo as permissões necessárias……</string>
-    <string name="error_root">Seu dispositivo não está com ROOT. Se ele já estiver com ROOT, confirme que você concedeu acesso de superusuário a este app na caixa de diálogo exibida.</string>
+    <string name="error_root">Não foi possível obter acesso ROOT. Se o dispositivo já tem ROOT, permita o acesso de superusuário a este app na caixa de diálogo exibida.</string>
     <string name="warn_">Aviso</string>
     <string name="error_su_timeout">Tempo esgotado aguardando a autorização de ROOT, verifique se o gerenciador de superusuário está em execução em segundo plano!</string>
     <string name="transparent_ui">Fundo transparente</string>
